@@ -12,6 +12,6 @@ The bot also keeps an few data-classes up to date while parsing packets, like Pl
 
 ### Interacting with the server
 
-Besides listening to the server, you probably also want to be able to interface with the server. This functionality is still under development
+Besides listening to the server, you probably also want to be able to interface with the server. This functionality is still under development.
 
 
